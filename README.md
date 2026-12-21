@@ -6,7 +6,7 @@ Hello readers of this READEM.md! This project that I am making (Archangel OS Pro
 
 # Developers
 - Me (Kowalski
-... Yeah, I'm doing this by myself.
+... Yeah, I'm doing this by myself).
 
 # The philosophy.
 The philosophy of Archangel OS is practical: You install the dependencies manually, just like Slackware GNU/Linux (This is optional, I'll make a flag for installing dependencies automatically). All the packages will be sourced from GitHub repositories, all of them will be read by a script in the OS, and checked if it's malicious, outdated, or safe. It can be beginner friendly (I will work on a graphical interface for easy installation), or for those who want to understand deeper inside of it, a minimal installation ISO with a handbook inside this GitHub repository.
